@@ -2,7 +2,7 @@ You can run with **docker-compose up**
 
 If you face any problem with docker-compose then please use this command and before that please create database in your local mysql named by **bp_accelerator**
 
-** mvn spring-boot:run -Dspring-boot.run.profiles=local**
+ `mvn spring-boot:run -Dspring-boot.run.profiles=local`
 
 
 Curl to  add applicant with projects
