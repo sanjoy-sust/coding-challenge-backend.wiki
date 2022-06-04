@@ -1,3 +1,9 @@
+You can run with _**docker-compose up**_
+
+If you face any problem with docker-compose then please use this command and before that please create database in your local mysql named by **bp_accelerator**
+** mvn spring-boot:run -Dspring-boot.run.profiles=local**
+
+
 Curl to  add applicant with projects
 
 `curl --location --request POST 'localhost:10222/applicant' \`
